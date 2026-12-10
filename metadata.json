@@ -1,0 +1,6 @@
+{
+  "name": "CromoPro",
+  "description": "CromoPro: Editor de video profesional con linea de tiempo multipista, efectos, transiciones, audio y herramientas de IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

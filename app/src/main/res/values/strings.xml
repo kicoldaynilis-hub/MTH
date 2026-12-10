@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CromoPro</string>
+    <string name="studio_tagline">Estudio de Edicion IA</string>
+    <string name="new_project">Nuevo Proyecto</string>
+    <string name="import_media">Importar Video o Foto</string>
+    <string name="export_video">Exportar</string>
+    <string name="ai_studio_title">Estudio IA Gemini</string>
+    <string name="empty_projects_title">Tu lienzo esta listo</string>
+    <string name="empty_projects_subtitle">Crea un proyecto con tus videos o fotos y edita con herramientas profesionales e IA.</string>
+</resources>
